@@ -1,0 +1,150 @@
+{
+  "users": [
+    {
+      "_id": "tfgw3rxiukbumrzn66hru",
+      "name": "Ahmad Lasani",
+      "username": "aaaaa",
+      "email": "ahmadlasani54@gmail.com",
+      "phone": "+918840677854",
+      "password": "$2b$10$aO.9Fv88bhSbXIiSa6p8d.QRwPxKB7ldpbJYbhtxGYqjEKGRMEhc6",
+      "avatar": "https://api.dicebear.com/7.x/adventurer/svg?seed=aaaaa",
+      "bio": "aaaaa",
+      "isAdmin": true,
+      "createdAt": "2026-07-16T09:30:48.641Z",
+      "updatedAt": "2026-07-16T09:30:48.641Z"
+    },
+    {
+      "_id": "8iosu9sowbr76j367r92ak",
+      "name": "Ahmad Lasana",
+      "username": "aaaaaa",
+      "email": "ahmadlasani55@gmail.com",
+      "phone": "+918840677855",
+      "password": "$2b$10$wfkwTst7JKV5gr3psPPiyeiSegrKFqumSXrJGuy9.aTTZbZuRQc9y",
+      "avatar": "https://api.dicebear.com/7.x/adventurer/svg?seed=aaaaaa",
+      "bio": "dsds",
+      "isAdmin": false,
+      "createdAt": "2026-07-16T09:32:00.151Z",
+      "updatedAt": "2026-07-16T09:32:00.152Z"
+    }
+  ],
+  "friendRequests": [
+    {
+      "_id": "1pycrh6jl42ekjd01fepd6",
+      "senderId": "8iosu9sowbr76j367r92ak",
+      "receiverId": "tfgw3rxiukbumrzn66hru",
+      "status": "accepted",
+      "createdAt": "2026-07-16T09:32:10.600Z",
+      "updatedAt": "2026-07-16T09:32:27.017Z"
+    }
+  ],
+  "groups": [
+    {
+      "_id": "80sh2l27orjvlfou9cntec",
+      "name": "Kashmir trip",
+      "description": "asfadf",
+      "members": [
+        "tfgw3rxiukbumrzn66hru",
+        "8iosu9sowbr76j367r92ak"
+      ],
+      "createdBy": "tfgw3rxiukbumrzn66hru",
+      "createdAt": "2026-07-16T09:32:45.674Z",
+      "updatedAt": "2026-07-16T09:32:45.674Z"
+    }
+  ],
+  "expenses": [
+    {
+      "_id": "gljcpmmse6qve8b9e1lwuq",
+      "groupId": "80sh2l27orjvlfou9cntec",
+      "description": "rwe",
+      "amount": 10000,
+      "category": "Other",
+      "paidBy": "tfgw3rxiukbumrzn66hru",
+      "splitMethod": "equal",
+      "splits": [
+        {
+          "userId": "tfgw3rxiukbumrzn66hru",
+          "amount": 5000,
+          "percentage": 50
+        },
+        {
+          "userId": "8iosu9sowbr76j367r92ak",
+          "amount": 5000,
+          "percentage": 50
+        }
+      ],
+      "notes": "",
+      "billImage": "",
+      "date": "2026-07-16T09:33:23.526Z",
+      "createdAt": "2026-07-16T09:33:23.528Z",
+      "updatedAt": "2026-07-16T09:33:23.528Z"
+    }
+  ],
+  "settlements": [
+    {
+      "_id": "r5wqf1pd9ae2ix3lwu97k6",
+      "groupId": "80sh2l27orjvlfou9cntec",
+      "fromUserId": "8iosu9sowbr76j367r92ak",
+      "toUserId": "tfgw3rxiukbumrzn66hru",
+      "amount": 5000,
+      "status": "completed",
+      "notes": "Cleared Suggested settlement path in group ledger.",
+      "createdAt": "2026-07-16T09:33:36.377Z",
+      "updatedAt": "2026-07-16T09:33:36.377Z"
+    }
+  ],
+  "notifications": [
+    {
+      "_id": "jprpo6e911ohd1jr85lyqh",
+      "userId": "tfgw3rxiukbumrzn66hru",
+      "title": "New Friend Request",
+      "message": "Ahmad Lasana (@aaaaaa) sent you a friend request.",
+      "type": "friend_request",
+      "isRead": false,
+      "createdAt": "2026-07-16T09:32:10.605Z",
+      "updatedAt": "2026-07-16T09:32:10.605Z"
+    },
+    {
+      "_id": "a36n7r96irtt2wuhnxhjso",
+      "userId": "8iosu9sowbr76j367r92ak",
+      "title": "Friend Request Accepted",
+      "message": "Ahmad Lasani accepted your friend request!",
+      "type": "friend_accepted",
+      "isRead": false,
+      "createdAt": "2026-07-16T09:32:27.021Z",
+      "updatedAt": "2026-07-16T09:32:27.021Z"
+    },
+    {
+      "_id": "clx9evye05hfudyb4ug0ve",
+      "userId": "8iosu9sowbr76j367r92ak",
+      "title": "Added to Group",
+      "message": "Ahmad Lasani added you to the group \"Kashmir trip\".",
+      "type": "group_invite",
+      "isRead": false,
+      "createdAt": "2026-07-16T09:32:45.678Z",
+      "updatedAt": "2026-07-16T09:32:45.678Z"
+    },
+    {
+      "_id": "hkev6kzxnhcuwxnenu7hs",
+      "userId": "8iosu9sowbr76j367r92ak",
+      "title": "New Split Registered",
+      "message": "Ahmad Lasani added \"rwe\" of 10000.00. Your split is 5000.00.",
+      "type": "expense_added",
+      "isRead": false,
+      "createdAt": "2026-07-16T09:33:23.533Z",
+      "updatedAt": "2026-07-16T09:33:23.533Z"
+    },
+    {
+      "_id": "8rhny4q014sx5jv07v23a",
+      "userId": "tfgw3rxiukbumrzn66hru",
+      "title": "Debt Settled",
+      "message": "Ahmad Lasana registered a settlement of 5000.00 to clear their debt.",
+      "type": "settlement_completed",
+      "isRead": false,
+      "createdAt": "2026-07-16T09:33:36.380Z",
+      "updatedAt": "2026-07-16T09:33:36.380Z"
+    }
+  ],
+  "recurringBills": [],
+  "payments": [],
+  "auditLogs": []
+}

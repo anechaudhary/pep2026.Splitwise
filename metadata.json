@@ -1,0 +1,6 @@
+{
+  "name": "SplitWise++",
+  "description": "Smart group expense and settlement management platform featuring modern visual analytics, automated debt balancing, real-time notification simulation, and full-stack MCA-level MERN architecture.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
